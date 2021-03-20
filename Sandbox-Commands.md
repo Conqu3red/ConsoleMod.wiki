@@ -1,10 +1,10 @@
 # Sandbox Commands
 ## Contents
-- [Position Modifiers](#Position_Modifiers)
-- [Scale Modifiers]()
-- [Rotation Modifiers]()
-- [Color Modifiers]()
-- [Concrete Pillars]()
+- [Position Modifiers](#position-modifiers)
+- [Scale Modifiers](#scale-modifiers)
+- [Rotation Modifiers](#rotation-modifiers)
+- [Color Modifiers](#color-modifiers)
+- [Concrete Pillars](#concrete-pillars)
 
 ## Position Modifiers
 These commands will execute for all possible selected sandbox objects.
