@@ -19,6 +19,7 @@ Note: hold down `F5` during simulation to enable the cinematic camera.
 
 - ## `cin_modify`
   Usage: `cin_modify <index: int> <?duration: float> <?ease: bool>`
+  
   [`Required`] index (int): index of the keyframe to modify
 
   [`Optional`] duration (float): how long to move from the previous frame to this keyframe
